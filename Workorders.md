@@ -17,6 +17,7 @@ Both of these commands open up the workorder interface.
 # Interfaces
 
 ![image](https://user-images.githubusercontent.com/14335486/156106188-991dbdc2-c9bf-40c0-8534-e2f884269fe4.png)
+
 Work orders appear with their icons. Below are the status of the workorder
 * **White** means the workorder is available, player doesn't have materials
 * **Green** means the workorder is available, player has materials
