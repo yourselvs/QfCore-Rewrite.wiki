@@ -2,6 +2,7 @@
 
 Commands should be documented in this wiki and grouped into related categories. Commands within these categories will likely be isolated to the same system, but there might be crossover between them. These will evolve over time.
 
+* [Miscellaneous Commands](https://github.com/yourselvs/QfCore-Rewrite/wiki/Miscellaneous-Commands)
 * [Workorders](https://github.com/yourselvs/QfCore-Rewrite/wiki/Workorders)
 * [Go](https://github.com/yourselvs/QfCore-Rewrite/wiki/Go)
 * [Announcements](https://github.com/yourselvs/QfCore-Rewrite/wiki/Announcements)
