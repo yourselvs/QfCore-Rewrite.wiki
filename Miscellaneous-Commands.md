@@ -1,0 +1,2 @@
+* /ext
+  * Extinguish a player
