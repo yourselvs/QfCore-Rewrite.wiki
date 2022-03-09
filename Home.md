@@ -6,7 +6,7 @@ Commands should be documented in this wiki and grouped into related categories. 
 * [Workorders](https://github.com/yourselvs/QfCore-Rewrite/wiki/Workorders)
 * [Go](https://github.com/yourselvs/QfCore-Rewrite/wiki/Go)
 * [Announcements](https://github.com/yourselvs/QfCore-Rewrite/wiki/Announcements)
-* Sites
+* [Sites](https://github.com/yourselvs/QfCore-Rewrite/wiki/Sites)
 * Landhomes
 * Guilds
 * Items
