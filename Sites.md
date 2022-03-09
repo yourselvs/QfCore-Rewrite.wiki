@@ -14,6 +14,15 @@ Sites are places that a player can teleport to, similar to warps. They can be ac
 * `/delsite [site name]`
   * Removes a site from the plugin by name
 
+## Site-specific commands
+Some commands go to specific sites. These are hard-coded into the plugin.
+* `/tlibrary`
+  * Teleport to site `tlibrary`
+* `/anvil`
+  * Teleport to site `tmanvil`
+* `/etable`
+  * Teleport to site `tmenchant`
+
 # Config files
 
 ### config_sites.yml
