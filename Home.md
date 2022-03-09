@@ -3,6 +3,7 @@
 Commands should be documented in this wiki and grouped into related categories. Commands within these categories will likely be isolated to the same system, but there might be crossover between them. These will evolve over time.
 
 * [Workorders](https://github.com/yourselvs/QfCore-Rewrite/wiki/Workorders)
+* [Go](https://github.com/yourselvs/QfCore-Rewrite/wiki/Go)
 * Sites
 * Landhomes
 * Guilds
