@@ -11,4 +11,4 @@ Clickable objects appear at preset locations in the inventory. Various objects s
 
 # Config files
 
-**There are no config files. Each option is hard-coded into the plugin and cannot be configured without revising the plugin.** The method which creates these options is `QfMoveMgr.DoGo` on line 128.
+**There are no config files. Each option is hard-coded into the plugin and cannot be configured without revising the plugin.** The method which creates these options is `QfMoveMgr.DoGo` on line 128. Click handling occurs in `QfMoveMgr.handleGoClick` on line 285.
