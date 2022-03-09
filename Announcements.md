@@ -1,4 +1,4 @@
-Announcements are broadcast periodically to the whole server. These are loaded from a config and are simple 
+Announcements are broadcast periodically to the whole server. These are loaded from the main config and are simple text broadcasts. Nothing interactive in them.
 
 # Commands
 * `/qann [announcement number]`
