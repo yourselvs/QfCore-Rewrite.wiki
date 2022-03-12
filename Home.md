@@ -7,7 +7,7 @@ Commands should be documented in this wiki and grouped into related categories. 
 * [Go](https://github.com/yourselvs/QfCore-Rewrite/wiki/Go)
 * [Announcements](https://github.com/yourselvs/QfCore-Rewrite/wiki/Announcements)
 * [Sites](https://github.com/yourselvs/QfCore-Rewrite/wiki/Sites)
-* [Towns](https://github.com/yourselvs/QfCore-Rewrite/wiki/Towns)
+* [Towns and Shops](https://github.com/yourselvs/QfCore-Rewrite/wiki/Towns-and-Shops)
 * Landhomes
 * Guilds
 * Items
