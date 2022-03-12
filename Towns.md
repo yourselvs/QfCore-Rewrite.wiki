@@ -1,9 +1,9 @@
 # Commands
-## Player
+### Player
 * `/myland`
 * `/mytown`
 * `/myshop`
-## Admin
+### Admin
 * `/land`
 * `/town`
 * `/shop`
