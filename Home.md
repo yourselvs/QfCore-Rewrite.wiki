@@ -8,6 +8,7 @@ Commands should be documented in this wiki and grouped into related categories. 
 * [Announcements](https://github.com/yourselvs/QfCore-Rewrite/wiki/Announcements)
 * [Sites](https://github.com/yourselvs/QfCore-Rewrite/wiki/Sites)
 * [Towns and Shops](https://github.com/yourselvs/QfCore-Rewrite/wiki/Towns-and-Shops)
+* [Tradesman](https://github.com/yourselvs/QfCore-Rewrite/wiki/Tradesman)
 * Landhomes
 * Guilds
 * Items
